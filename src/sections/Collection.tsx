@@ -4,7 +4,7 @@ import { categories, partyKits, products, type Category } from '@/data/products'
 import { ProductCard } from '@/components/ProductCard'
 import { SectionHeading } from '@/components/SectionHeading'
 
-type Item = { key: string; to: string; name: string; image: string; category: Category; badge?: string }
+type Item = { key: string; to: string; name: string; image: string; hover?: string; category: Category; badge?: string }
 
 const tagOf = (c: Category) => categories.find((x) => x.id === c)!.label
 
@@ -15,6 +15,7 @@ const items: Item[] = (() => {
     to: `/produtos/${p.slug}`,
     name: p.name,
     image: p.cover,
+    hover: p.gallery[0],
     category: p.category,
   }))
   list.splice(8, 0, {
@@ -22,6 +23,7 @@ const items: Item[] = (() => {
     to: '/kits',
     name: partyKits.title,
     image: partyKits.cover,
+    hover: partyKits.illustrations[1],
     category: 'kits',
     badge: partyKits.cardBadge,
   })
@@ -44,7 +46,7 @@ export function Collection() {
       <div className="container">
         <div className="collection__head">
           <SectionHeading
-            index="02"
+            index="01"
             eyebrow="Nossos Serviços"
             title="A coleção"
             accent="Lili Decorado"
@@ -81,6 +83,7 @@ export function Collection() {
                 to={it.to}
                 name={it.name}
                 image={it.image}
+                hoverImage={it.hover}
                 tag={tagOf(it.category)}
                 badge={it.badge}
                 index={i}

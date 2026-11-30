@@ -9,8 +9,8 @@ import { WhatsAppIcon } from './Icons'
 
 export const navLinks = [
   { id: 'home', label: 'Home' },
-  { id: 'sobre', label: 'Sobre Nós' },
   { id: 'servicos', label: 'Serviços' },
+  { id: 'sobre', label: 'Sobre Nós' },
   { id: 'depoimentos', label: 'Depoimentos' },
   { id: 'orcamento', label: 'Orçamento' },
   { id: 'faq', label: 'FAQ' },
