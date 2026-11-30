@@ -4,6 +4,7 @@ import { Cursor } from '@/components/Cursor'
 import { FloatingActions, Grain, RouteScroll, ScrollProgress } from '@/components/Chrome'
 import { Footer } from '@/components/Footer'
 import { Navbar } from '@/components/Navbar'
+import { MobileDock } from "@/components/MobileDock"
 import { Preloader } from '@/components/Preloader'
 import { SmoothScroll } from '@/components/SmoothScroll'
 import { easeInOut } from '@/lib/motion'
@@ -41,6 +42,7 @@ export default function App() {
   return (
     <MotionConfig reducedMotion="user">
       <SmoothScroll>
+        <a href="#conteudo" className="skip">Pular para o conteúdo</a>
         <Preloader />
         <ScrollProgress />
         <Navbar />
@@ -59,6 +61,7 @@ export default function App() {
         </AnimatePresence>
         <Footer />
         <FloatingActions />
+        <MobileDock />
         <Cursor />
         <Grain />
       </SmoothScroll>

@@ -8,6 +8,7 @@ import { Process } from '@/sections/Process'
 import { Testimonials } from '@/sections/Testimonials'
 import { QuoteSection } from '@/sections/QuoteSection'
 import { Faq } from '@/sections/Faq'
+import { Showcase } from '@/sections/Showcase'
 
 export default function Home() {
   useDocumentTitle()
@@ -15,9 +16,10 @@ export default function Home() {
     <>
       <Hero />
       <Ticker />
-      <About />
       <Collection />
+      <About />
       <Statement />
+      <Showcase />
       <Process />
       <Testimonials />
       <QuoteSection />

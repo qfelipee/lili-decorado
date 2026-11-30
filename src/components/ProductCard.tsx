@@ -8,6 +8,7 @@ type Props = {
   to: string
   name: string
   image: string
+  hoverImage?: string
   tag: string
   index: number
   badge?: string
@@ -16,7 +17,7 @@ type Props = {
 
 /** Card com inclinação 3D, brilho que segue o mouse e zoom na imagem. */
 export const ProductCard = forwardRef<HTMLDivElement, Props>(function ProductCard(
-  { to, name, image, tag, index, badge, size = 'default' },
+  { to, name, image, hoverImage, tag, index, badge, size = 'default' },
   ref,
 ) {
   const rx = useSpring(0, { stiffness: 200, damping: 20 })
@@ -54,6 +55,7 @@ export const ProductCard = forwardRef<HTMLDivElement, Props>(function ProductCar
       <Link to={to} className="pcard__link" onPointerMove={move} onPointerLeave={leave} data-cursor="view" data-cursor-label="Ver">
         <div className="pcard__media">
           <Img src={image} alt={name} />
+          {hoverImage && <img src={hoverImage} alt="" className="pcard__alt" loading="lazy" aria-hidden="true" />}
           <motion.div className="pcard__glare" style={{ background: glare }} />
         </div>
         {badge && <span className="pcard__badge">{badge}</span>}

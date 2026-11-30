@@ -22,7 +22,7 @@ export function About() {
   return (
     <section className="about section" id="sobre">
       <div className="container">
-        <SectionHeading index="01" eyebrow="Sobre Nós" title="Paixão por criar," accent="arte em cada detalhe" />
+        <SectionHeading index="02" eyebrow="Sobre Nós" title="Paixão por criar," accent="arte em cada detalhe" />
 
         <div className="about__row">
           <div className="about__media">

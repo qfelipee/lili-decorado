@@ -14,7 +14,7 @@ export function Process() {
   return (
     <section className="process section">
       <div className="container">
-        <SectionHeading index="03" eyebrow="Como funciona" title="Do print à festa," accent="sem complicação" />
+        <SectionHeading index="04" eyebrow="Como funciona" title="Do print à festa," accent="sem complicação" />
         <div className="process__list" ref={ref}>
           <div className="process__line" aria-hidden="true">
             <motion.span style={{ scaleX: scale }} className="process__line-fill process__line-fill--x" />

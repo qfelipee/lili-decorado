@@ -14,7 +14,7 @@ export function Faq() {
     <section className="faq section" id="faq">
       <div className="container faq__grid">
         <div className="faq__aside">
-          <SectionHeading index="06" eyebrow="FAQ" title="Perguntas" accent="frequentes" subtitle="Tire suas dúvidas mais comuns" />
+          <SectionHeading index="07" eyebrow="FAQ" title="Perguntas" accent="frequentes" subtitle="Tire suas dúvidas mais comuns" />
           <Reveal delay={0.2}>
             <Button href={wa(brand.quoteMessage)} variant="ghost" icon="whatsapp">
               Falar no WhatsApp

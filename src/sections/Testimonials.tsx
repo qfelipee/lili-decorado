@@ -13,7 +13,7 @@ export function Testimonials() {
     <section className="testimonials section" id="depoimentos">
       <div className="container">
         <SectionHeading
-          index="04"
+          index="05"
           eyebrow="Depoimentos"
           title="Quem viveu,"
           accent="se encantou"
